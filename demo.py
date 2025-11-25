@@ -1,0 +1,2 @@
+print("amogh")
+print("vvce")
